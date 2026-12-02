@@ -350,3 +350,9 @@ border: 1px solid #d5dde8;
     height: 139px;
   }
 }
+
+@media (max-width: 360px) {
+  .topnav {
+    column-gap: 0.45rem;
+  }
+}
