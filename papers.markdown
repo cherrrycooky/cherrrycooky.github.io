@@ -17,7 +17,7 @@ permalink: /papers/
 ## Manuscripts
 
 <ul class="item-list papers-list">
-  <li>
+  <li id="credit-scoring-surrogates">
     <span class="tag tag-submitted">Submitted</span>
     <span class="paper-title">Evaluation of surrogate models in credit scoring: An empirical analysis of Korean card-loan data.</span><br>
     <strong>Y. Kim</strong>, Y. Jo, D. Lee, G. Park, and S. Jung.
