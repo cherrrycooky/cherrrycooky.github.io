@@ -4,11 +4,21 @@ title: Home
 ---
 
 <section class="home-hero">
-  <div class="home-main">
+  <div class="home-intro">
     <h1>Yongjae Kim</h1>
     <p class="lead">
       I am a Postdoctoral Researcher at the Institute for Data Innovation in Science, Seoul National University. I received my Ph.D. in Statistics from Seoul National University in 2026, advised by Prof. <a href="https://jung.snu.ac.kr/">Sungkyu Jung</a>.
     </p>
+  </div>
+  <div class="portrait-frame">
+    <picture>
+      {%- assign portrait_webp = site.static_files | where: 'path', '/assets/img/profile.webp' | first %}
+      {% if portrait_webp %}<source srcset="{{ portrait_webp.path | relative_url }}" type="image/webp">{% endif %}
+      <img src="{{ '/assets/img/profile.jpg' | relative_url }}" width="1233" height="1818" alt="Yongjae Kim" onerror="this.parentElement.style.display='none'; this.parentElement.nextElementSibling.style.display='flex';">
+    </picture>
+    <div class="portrait-placeholder">Yongjae Kim</div>
+  </div>
+  <div class="home-details">
     <p>
     My research focuses on statistical inference, especially nonparametric methods for measuring dependence, association, and conditional association in mixed-type and high-dimensional data. I am interested in characterizing complex relationships without relying on restrictive parametric models, with connections to distribution-free inference, feature screening, variable selection, and modern biomedical data analysis.
     </p>
@@ -30,10 +40,6 @@ title: Home
       <a href="{{ '/cv.pdf' | relative_url }}">CV</a>
     </p>
   </div>
-  <aside class="portrait-frame" aria-label="Profile photo placeholder">
-    <img src="{{ '/assets/img/profile.jpg' | relative_url }}" alt="Yongjae Kim" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
-    <div class="portrait-placeholder">Yongjae Kim</div>
-  </aside>
 </section>
 
 <section class="news-section">
