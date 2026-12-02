@@ -22,12 +22,12 @@ permalink: /papers/
     <span class="paper-title">Evaluation of surrogate models in credit scoring: An empirical analysis of Korean card-loan data.</span><br>
     <strong>Y. Kim</strong>, Y. Jo, D. Lee, G. Park, and S. Jung.
   </li>
-  <li>
+  <li id="attribute-disclosure-risks">
     <span class="tag tag-submitted">Submitted</span>
     <span class="paper-title">A unified framework for measuring attribute disclosure risks in synthetic data.</span> <a href="https://github.com/JiwooKim97/ADR">[code]</a><br>
     <strong>Y. Kim</strong>, J. Kim, and S. Jung.
   </li>
-  <li>
+  <li id="mixed-type-association">
     <span class="tag tag-submitted">Submitted</span>
     <span class="paper-title">An association measure for mixed-type variables.</span> <a href="https://arxiv.org/abs/2607.26508">[arXiv]</a> <a href="https://github.com/cherrrycooky/xiprime">[code]</a><br>
     <strong>Y. Kim</strong>, H. Moon, and S. Jung.
